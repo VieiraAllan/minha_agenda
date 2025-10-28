@@ -1,0 +1,162 @@
+/* --- Configurações Gerais --- */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    /* NOVO: Background Degradê */
+    background: linear-gradient(135deg, #000000 35%, #ff0004 100%);
+    /*
+        Explicação do degradê:
+        - 135deg: Ângulo diagonal (do canto superior esquerdo para o inferior direito)
+        - Cor preta do Flamengo
+        - Cor vermelha do Flamengo
+    */
+    margin: 0;
+    padding: 20px;
+    /* Garante que o degradê cubra a altura mínima da tela */
+    min-height: 100vh; 
+}
+
+/* --- Layout Principal (para index.php) --- */
+.container-principal {
+    display: flex;
+    gap: 30px; 
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+
+/* --- Estilo de "Card" para os containers (Mantido os brancos para contraste) --- */
+.formulario, .lista, .container-edicao {
+    background-color: rgba(255, 255, 255, 0.95); /* Branco levemente transparente */
+    border-radius: 12px; /* Borda mais arredondada */
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Sombra mais destacada */
+}
+
+/* Ajuste de largura para a index */
+.container-principal .formulario {
+     flex: 1; 
+}
+.container-principal .lista {
+    flex: 2; 
+}
+
+/* Container para a página de edição (centralizado) */
+.container-edicao {
+    max-width: 600px;
+    margin: 40px auto; /* Aumentei a margem superior/inferior */
+}
+
+h2 {
+    color: #3f2b96;
+    border-bottom: 2px solid #a8c0ff;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* --- Formulários --- */
+form p {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block; 
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+form input[type="text"],
+form input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus {
+    border-color: #3f2b96; /* Destaca a borda ao clicar no campo */
+    outline: none;
+}
+
+
+form button, .btn {
+    background-color: #ff0004; /* O vermelho do Mengão */
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+form button:hover, .btn:hover {
+    background-color: #000000;
+    color: #ff0004;
+    
+}
+
+/* --- Tabela de Contatos --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background-color: #f0f4ff; /* Fundo do cabeçalho um pouquinho azulado */
+    color: #333;
+    font-weight: bold;
+}
+
+/* Efeito de hover nas linhas */
+tbody tr:hover {
+    background-color: #f8f8ff;
+}
+
+/* --- Links de Ações (Editar/Excluir) --- */
+.acoes a {
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    margin-right: 5px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+    white-space: nowrap; /* Evita quebrar linha */
+}
+
+.acoes a.editar {
+    background-color: #ffc107;
+    color: #333;
+}
+.acoes a.excluir {
+    background-color: #dc3545;
+    color: white;
+}
+.acoes a.editar:hover {
+    background-color: #e0a800;
+    color: #000000;
+}
+.acoes a.excluir:hover {
+    background-color: #c82333;
+    color: #000000;
+}
+
+/* Botão de cancelar (em editar.php) */
+.btn-cancelar {
+    background-color: #6c757d; 
+    margin-left: 10px;
+}
+.btn-cancelar:hover {
+    background-color: #5a6268;
+}
